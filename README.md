@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-## Hi, I'm Joseph
+## Hi, I'm RevAJ
 
 I'm a Software Engineering student with hands-on experience in academic software projects, application development and team coordination.
 
